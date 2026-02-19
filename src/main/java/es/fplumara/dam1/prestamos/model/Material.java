@@ -1,18 +1,20 @@
 package es.fplumara.dam1.prestamos.model;
 
+import java.util.HashSet;
 import java.util.Set;
 
 public abstract class Material implements Identificable{
-    String id;
-    String nombre;
-    EstadoMaterial estado;
-    Set<String> etiquetas;
+    private String id;
+    private String nombre;
+    private EstadoMaterial estado;
+    private Set<String> etiquetas;
 
-    public Material(String id, String nombre) {
+    //constructor
+    public Material(String id, String nombre,EstadoMaterial estado) {
         this.id = id;
         this.nombre = nombre;
         this.estado = estado;
-        this.etiquetas = etiquetas;
+        this.etiquetas = new HashSet<>();
     }
 
     @Override
